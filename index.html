@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Great Bread — Fresh Daily Bakery</title>
+    <meta name="description" content="A minimalist single page for selling bread: menu, about us, testimonials, location, and a WhatsApp order call to action." />
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" xintegrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <style>
+        :root {
+            --bs-body-bg: #faf8f6;
+            --bs-primary: #b45309; /* caramel */
+            --bs-secondary: #f59e0b; /* honey */
+            --bs-gray-500: #6b7280;
+            --bs-gray-300: #e5e7eb;
+            --bs-font-sans-serif: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, "Helvetica Neue", Arial, sans-serif;
+        }
+        body {
+            font-family: var(--bs-font-sans-serif);
+            background-color: var(--bs-body-bg);
+            color: var(--bs-text);
+        }
+        .text-brand { color: var(--bs-primary); }
+        .bg-brand { background-color: var(--bs-primary) !important; }
+        .btn-brand { background-color: var(--bs-secondary); border-color: var(--bs-secondary); color: white; }
+        .btn-brand:hover { background-color: var(--bs-primary); border-color: var(--bs-primary); }
+        
+        .navbar-brand .logo {
+            width: 38px; height: 38px;
+            border-radius: 50%;
+            display: grid; place-items: center;
+            background: conic-gradient(from 180deg, var(--bs-primary), var(--bs-secondary));
+            color: white; font-weight: 700;
+            box-shadow: 0 8px 30px rgba(0,0,0,.06);
+        }
+
+        .hero-img {
+            min-height: 300px;
+            background: linear-gradient(135deg,#fff 0%, #fff6 30%, #f4e7d6 100%);
+        }
+        .hero-img .placeholder {
+            height: 100%; display: grid; place-items: center;
+            color: #9ca3af; font-weight: 600;
+        }
+
+        .floating-wa {
+            position: fixed;
+            bottom: 1.5rem;
+            right: 1.5rem;
+            width: 56px;
+            height: 56px;
+            z-index: 1030;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(180deg, var(--bs-secondary), var(--bs-primary));
+            box-shadow: 0 8px 30px rgba(0,0,0,.06);
+        }
+        .floating-wa i {
+            color: white;
+            font-size: 1.5rem;
+        }
+        
+    </style>
+</head>
+<body>
+
+<header>
+    <nav class="navbar navbar-expand-lg sticky-top bg-white bg-opacity-75 shadow-sm">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="#home">
+                <div class="logo">RM</div>
+                <span class="fw-bold">Great Bread</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#menu">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#testimonials">Testimonials</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#location">Location</a>
+                    </li>
+                    <li class="nav-item ms-lg-3">
+                        <a class="btn btn-brand rounded-pill shadow-sm" href="https://wa.me/6281234567890?text=Hello%20Great%20Bread,%20I'd%20like%20to%20order" target="_blank" rel="noopener">Order WA</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<section class="container py-5" id="home">
+    <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+            <div class="p-4 rounded-4 shadow-sm bg-white">
+                <span class="badge rounded-pill border border-dark-subtle text-body-secondary mb-3">🥐 Fresh Daily • No Preservatives</span>
+                <h1 class="display-4 fw-bold mb-3">Warm bread, soft texture, a taste that makes you crave more.</h1>
+                <p class="lead text-body-secondary mb-4">Made every morning with selected ingredients. Perfect for breakfast, lunch boxes, and a small gift for your loved ones.</p>
+                <div class="d-flex flex-wrap gap-2">
+                    <a class="btn btn-brand btn-lg rounded-pill shadow-sm" href="#menu">View Menu</a>
+                    <a class="btn btn-outline-secondary btn-lg rounded-pill" href="https://wa.me/6281234567890?text=Hello%20Great%20Bread,%20I'd%20like%20to%20order" target="_blank" rel="noopener">Order via WhatsApp</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-6 d-none d-lg-block">
+            <div class="rounded-4 overflow-hidden shadow-sm hero-img">
+                <!-- Corrected placeholder image tag for hero section -->
+                <img src="https://placehold.co/600x400/b45309/ffffff?text=Great%20Bread" alt="Delicious fresh bread" class="w-100 h-100 object-fit-cover">
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="menu" class="py-5">
+    <div class="container">
+        <div class="d-flex justify-content-between align-items-end mb-4">
+            <div>
+                <h2 class="mb-0">Favorite Menu</h2>
+                <p class="text-body-secondary mb-0 d-none d-md-block">Want to add more products? Just duplicate the card below.</p>
+            </div>
+        </div>
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
+            <div class="col">
+                <article class="card h-100 shadow-sm rounded-4 border-0">
+                    <!-- Corrected placeholder image tag for product -->
+                    <img src="https://placehold.co/600x400/f59e0b/ffffff?text=Chocolate%20Bread" class="card-img-top object-fit-cover" alt="Chocolate Pull-Apart Bread">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title fw-bold">Chocolate Pull-Apart Bread</h5>
+                        <p class="card-text text-body-secondary">Melted chocolate filling, super soft.</p>
+                        <div class="mt-auto">
+                            <span class="fw-bold fs-5 d-block mb-2">Rp 18.000</span>
+                            <a href="https://wa.me/6281234567890?text=Hello,%20I'd%20like%20to%20order%20Chocolate%20Pull-Apart%20Bread" class="btn btn-brand w-100" target="_blank" rel="noopener">Order</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            <div class="col">
+                <article class="card h-100 shadow-sm rounded-4 border-0">
+                    <!-- Corrected placeholder image tag for product -->
+                    <img src="https://placehold.co/600x400/b45309/ffffff?text=Butter%20Croissant" class="card-img-top object-fit-cover" alt="Butter Croissant">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title fw-bold">Butter Croissant</h5>
+                        <p class="card-text text-body-secondary">Flaky outside, buttery inside.</p>
+                        <div class="mt-auto">
+                            <span class="fw-bold fs-5 d-block mb-2">Rp 14.000</span>
+                            <a href="https://wa.me/6281234567890?text=Hello,%20I'd%20like%20to%20order%20Butter%20Croissant" class="btn btn-brand w-100" target="_blank" rel="noopener">Order</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            <div class="col">
+                <article class="card h-100 shadow-sm rounded-4 border-0">
+                    <!-- Corrected placeholder image tag for product -->
+                    <img src="https://placehold.co/600x400/f59e0b/ffffff?text=Sugar%20Donut" class="card-img-top object-fit-cover" alt="Sugar Donut">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title fw-bold">Sugar Donut</h5>
+                        <p class="card-text text-body-secondary">Fluffy, simple, always a favorite.</p>
+                        <div class="mt-auto">
+                            <span class="fw-bold fs-5 d-block mb-2">Rp 7.000</span>
+                            <a href="https://wa.me/6281234567890?text=Hello,%20I'd%20like%20to%20order%20Sugar%20Donut" class="btn btn-brand w-100" target="_blank" rel="noopener">Order</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            <div class="col">
+                <article class="card h-100 shadow-sm rounded-4 border-0">
+                    <!-- Corrected placeholder image tag for product -->
+                    <img src="https://placehold.co/600x400/b45309/ffffff?text=Sausage%20Cheese%20Bread" class="card-img-top object-fit-cover" alt="Sausage and Cheese Bread">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title fw-bold">Sausage and Cheese Bread</h5>
+                        <p class="card-text text-body-secondary">Savory and delicious, great for a snack.</p>
+                        <div class="mt-auto">
+                            <span class="fw-bold fs-5 d-block mb-2">Rp 16.000</span>
+                            <a href="https://wa.me/6281234567890?text=Hello,%20I'd%20like%20to%20order%20Sausage%20and%20Cheese%20Bread" class="btn btn-brand w-100" target="_blank" rel="noopener">Order</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            <div class="col">
+                <article class="card h-100 shadow-sm rounded-4 border-0">
+                    <!-- Corrected placeholder image tag for product -->
+                    <img src="https://placehold.co/600x400/f59e0b/ffffff?text=Garlic%20Bread" class="card-img-top object-fit-cover" alt="Garlic Bread">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title fw-bold">Garlic Bread</h5>
+                        <p class="card-text text-body-secondary">Aromatic, buttery, with parsley flakes.</p>
+                        <div class="mt-auto">
+                            <span class="fw-bold fs-5 d-block mb-2">Rp 20.000</span>
+                            <a href="https://wa.me/6281234567890?text=Hello,%20I'd%20like%20to%20order%20Garlic%20Bread" class="btn btn-brand w-100" target="_blank" rel="noopener">Order</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="about" class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-4">About Us</h2>
+        <p class="lead text-center text-body-secondary mb-5">Our simple commitment: delicious bread every day.</p>
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-4 g-4">
+            <div class="col">
+                <div class="card h-100 shadow-sm rounded-4 p-3 border-0">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Fresh Daily</h5>
+                        <p class="card-text text-body-secondary">Made every morning, sold on the same day.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100 shadow-sm rounded-4 p-3 border-0">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Selected Ingredients</h5>
+                        <p class="card-text text-body-secondary">Premium butter, quality flour, no preservatives.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100 shadow-sm rounded-4 p-3 border-0">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Hygienic</h5>
+                        <p class="card-text text-body-secondary">Clean kitchen, maintained sanitation standards.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100 shadow-sm rounded-4 p-3 border-0">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Pre-Order & Events</h5>
+                        <p class="card-text text-body-secondary">Accepting orders for gatherings, meetings, or hampers.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="testimonials" class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-4">Testimonials</h2>
+        <p class="lead text-center text-body-secondary mb-5">What our customers say.</p>
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4">
+            <div class="col">
+                <div class="card shadow-sm rounded-4 p-3 border-0 h-100">
+                    <div class="card-body">
+                        <p class="fst-italic mb-2">"The bread is so soft! My kids love it."</p>
+                        <p class="mb-0 text-body-secondary"><small>— Maya, Tebet</small></p>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card shadow-sm rounded-4 p-3 border-0 h-100">
+                    <div class="card-body">
+                        <p class="fst-italic mb-2">"The garlic bread is so fragrant and savory, I'm a repeat customer!"</p>
+                        <p class="mb-0 text-body-secondary"><small>— Ardi, Cilandak</small></p>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card shadow-sm rounded-4 p-3 border-0 h-100">
+                    <div class="card-body">
+                        <p class="fst-italic mb-2">"Fast delivery, consistent taste."</p>
+                        <p class="mb-0 text-body-secondary"><small>— Rina, Bintaro</small></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="location" class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-4">Location & Opening Hours</h2>
+        <p class="lead text-center text-body-secondary mb-5">Visit us or order online.</p>
+        <div class="row g-4">
+            <div class="col-md-7">
+                <div class="ratio ratio-16x9 rounded-4 shadow-sm">
+                    <!-- Replace src with your address's map embed -->
+                    <iframe loading="lazy" allowfullscreen src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.3330379817463!2d106.827153!3d-6.21462!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f3e6d9c0c3e1%3A0x2a3d3b4c5f1a2c!2sJakarta!5e0!3m2!1sen!2sid!4v1680000000000" class="rounded-4"></iframe>
+                </div>
+            </div>
+            <div class="col-md-5">
+                <div class="card h-100 shadow-sm rounded-4 p-4 border-0 d-flex flex-column justify-content-center">
+                    <div class="card-body">
+                        <div class="mb-3">
+                            <strong>Address:</strong><br/>Jl. Contoh No. 123, Jakarta
+                        </div>
+                        <div class="mb-3">
+                            <strong>Opening Hours:</strong><br/>Monday–Saturday 07.00 AM–06.00 PM, Sunday 08.00 AM–04.00 PM
+                        </div>
+                        <div class="mb-4">
+                            <strong>Delivery:</strong><br/>Around 5–7 km area, shipping fees follow courier rates.
+                        </div>
+                        <a class="btn btn-brand w-100 rounded-pill" target="_blank" rel="noopener" href="https://wa.me/6281234567890?text=Hello%20Great%20Bread,%20I'd%20like%20to%20ask%20about%20stock%20and%20order">Chat WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-5">
+    <div class="container">
+        <div class="card text-center shadow-sm rounded-4 p-5 bg-white border-0">
+            <h2 class="mb-3">Ready to Order?</h2>
+            <p class="lead text-body-secondary mb-4">Click the button below for a quick order via WhatsApp.</p>
+            <a class="btn btn-brand btn-lg w-auto mx-auto rounded-pill" href="https://wa.me/6281234567890?text=Hello%20Great%20Bread,%20I'd%20like%20to%20order" target="_blank" rel="noopener">Order Now</a>
+        </div>
+    </div>
+</section>
+
+<footer class="py-4 border-top">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center">
+        <div class="copyright text-body-secondary">© <span id="year"></span> Great Bread</div>
+        <div class="socials d-flex gap-4 fs-4" aria-label="Follow us on social media">
+            <a href="https://www.instagram.com/rotimantap" target="_blank" rel="noopener" class="text-body-secondary" title="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="https://www.tiktok.com/@rotimantap" target="_blank" rel="noopener" class="text-body-secondary" title="TikTok"><i class="bi bi-tiktok"></i></a>
+            <a href="https://www.facebook.com/rotimantap" target="_blank" rel="noopener" class="text-body-secondary" title="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="https://wa.me/6281234567890" target="_blank" rel="noopener" class="text-body-secondary" title="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+        </div>
+    </div>
+</footer>
+
+<a href="https://wa.me/6281234567890?text=Hello%20Great%20Bread,%20I'd%20like%20to%20order" target="_blank" rel="noopener" aria-label="Chat WhatsApp" title="Chat WhatsApp" class="floating-wa">
+    <i class="bi bi-whatsapp"></i>
+</a>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" xintegrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+<script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
